@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993575708722",
+    "project_id": "lab4-muhkrizz",
+    "storage_bucket": "lab4-muhkrizz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993575708722:android:61b0b2b34c1589adf6342b",
+        "android_client_info": {
+          "package_name": "com.example.lab4_muhkrizz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhDRFE14mkfrhBcwldlA5Vx0taI851CfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
